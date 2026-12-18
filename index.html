@@ -1,0 +1,348 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>ADCR Awards 2027 — Конкурс Клуба Арт-директоров России</title>
+<meta name="description" content="ADCR Awards — профессиональный конкурс Art Directors Club Russia. XXIII сезон 2027: старт 10 марта. Семь причин подать заявку.">
+<link rel="stylesheet" href="style.css">
+<script>document.documentElement.className += ' js';</script>
+</head>
+<body>
+
+<!-- ============================================================ Шапка -->
+<header class="nav" aria-label="Главное меню">
+  <a class="nav__logo" href="#top" aria-label="ADCR Awards — на главную"><img src="assets/logo-small.svg" alt="ADCR" width="50" height="56"></a>
+  <nav class="nav__menu" aria-label="Навигация по сайту">
+    <a href="#about">О клубе</a>
+    <a href="#about">О конкурсе</a>
+    <a href="#categories">Категории и требования</a>
+    <a href="#about">Жюри</a>
+    <a href="#why">Стоимость</a>
+    <a href="#why">Победители</a>
+    <a href="#why">Партнёры</a>
+    <a href="#why">Блог</a>
+    <a href="#footer">Контакты</a>
+    <a href="#footer">Трендбук</a>
+    <a href="#footer">FAQ</a>
+  </nav>
+  <div class="nav__actions">
+    <a class="nav__login" href="#footer">Войти</a>
+    <a class="btn btn--white btn--sm" href="#why">Подать работу</a>
+  </div>
+</header>
+
+<main id="top">
+
+<!-- ============================================================ Главный экран -->
+<section class="screen" id="screen" aria-label="Главный экран">
+  <canvas class="screen__liquid" id="liquidCanvas" aria-hidden="true"></canvas>
+  <canvas class="screen__canvas" id="screenCanvas" aria-hidden="true"></canvas>
+  <div class="screen__content">
+    <div class="hero container">
+      <div class="hero__top">
+        <p class="hero__label">Конкурс Клуба Арт-директоров России / XXIII сезон</p>
+        <h1 class="hero__title" id="heroTitle"><span>ADCR</span><br><span>AWARDS</span></h1>
+      </div>
+      <div class="hero__details">
+        <div class="hero__rule"></div>
+        <div class="hero__info">
+          <p class="hero__desc">Профессиональный конкурс Art Directors Club Russia. Отмечаем лучшие идеи, дизайн и рекламу года — и задаём планку для индустрии.</p>
+          <div class="stage" aria-label="Календарь конкурса">
+            <div class="stage__head">
+              <span class="badge">10 марта</span>
+              <h2 class="stage__title">Старт сезона</h2>
+            </div>
+            <div class="stage__buttons">
+              <a class="btn btn--white" href="#why">Подать заявку по ранней цене</a>
+              <a class="btn btn--ghost" href="#about">Регламент Конкурса</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="stats" aria-label="Конкурс в цифрах">
+      <div class="stats__rail" aria-hidden="true">
+        <div class="stats__marquee" id="statsMarquee">
+          <div class="stats__group" aria-label="Конкурс в цифрах">
+            <div class="stat"><span class="stat__value">17</span><p class="stat__cap">миллионов PR-охват проекта</p><span class="stat__dot"><img src="assets/dot.svg" alt="" width="6" height="6"></span></div>
+            <div class="stat"><span class="stat__value">40+</span><p class="stat__cap">партнёров</p><span class="stat__dot"><img src="assets/dot.svg" alt="" width="6" height="6"></span></div>
+            <div class="stat"><span class="stat__value">2004</span><p class="stat__cap">год основания конкурса</p><span class="stat__dot"><img src="assets/dot.svg" alt="" width="6" height="6"></span></div>
+            <div class="stat"><span class="stat__value">4</span><p class="stat__cap">направления: реклама, дизайн, студенты, молодые креаторы</p><span class="stat__dot"><img src="assets/dot.svg" alt="" width="6" height="6"></span></div>
+            <div class="stat"><span class="stat__value">40+</span><p class="stat__cap">партнёров</p><span class="stat__dot"><img src="assets/dot.svg" alt="" width="6" height="6"></span></div>
+          </div>
+          <div class="stats__group" aria-hidden="true">
+            <div class="stat"><span class="stat__value">17</span><p class="stat__cap">миллионов PR-охват проекта</p><span class="stat__dot"><img src="assets/dot.svg" alt="" width="6" height="6"></span></div>
+            <div class="stat"><span class="stat__value">40+</span><p class="stat__cap">партнёров</p><span class="stat__dot"><img src="assets/dot.svg" alt="" width="6" height="6"></span></div>
+            <div class="stat"><span class="stat__value">2004</span><p class="stat__cap">год основания конкурса</p><span class="stat__dot"><img src="assets/dot.svg" alt="" width="6" height="6"></span></div>
+            <div class="stat"><span class="stat__value">4</span><p class="stat__cap">направления: реклама, дизайн, студенты, молодые креаторы</p><span class="stat__dot"><img src="assets/dot.svg" alt="" width="6" height="6"></span></div>
+            <div class="stat"><span class="stat__value">40+</span><p class="stat__cap">партнёров</p><span class="stat__dot"><img src="assets/dot.svg" alt="" width="6" height="6"></span></div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="about" id="about">
+      <div class="container"><div class="about__row">
+        <div class="about__mark" aria-label="ADCR"><img src="assets/logo-big.svg" alt="" width="282" height="316"></div>
+        <div class="about__body">
+          <p class="about__lead">ADCR Awards — российский конкурс в области креатива, дизайна и рекламы. Работы оценивает совет жюри из ведущих арт-директоров и креативных лидеров страны, победы идут в зачёт Рейтинга креативности АКАР.</p>
+          <div class="about__links">
+            <a class="link" href="#about">О клубе и конкурсе →<span class="link__line"></span></a>
+            <a class="link" href="#about">Положение о жюри →<span class="link__line"></span></a>
+            <a class="link" href="#about">Презентация проекта, PDF →<span class="link__line"></span></a>
+          </div>
+        </div>
+      </div></div>
+    </div>
+  </div>
+</section>
+
+<!-- ============================================================ 02 — Зачем участвовать -->
+<section class="why" id="why" aria-labelledby="whyTitle">
+  <div class="why__head">
+    <h2 class="why__title" id="whyTitle">Зачем участвовать<br>в ADCR Awards?</h2>
+    <div class="why__ctrl">
+      <span class="why__count" id="whyCount" aria-live="polite">01 / 08</span>
+      <div class="arrows">
+        <button class="arrow arrow--prev" id="whyPrev" type="button" aria-label="Предыдущий слайд" disabled>←</button>
+        <button class="arrow arrow--next" id="whyNext" type="button" aria-label="Следующий слайд">→</button>
+      </div>
+    </div>
+  </div>
+
+  <div class="slider" id="whySlider" tabindex="0" aria-roledescription="карусель" aria-label="Семь причин и трендбук">
+    <div class="slider__track" id="whyTrack">
+      <article class="slide" aria-label="01 из 08">
+        <div class="slide__icon"><img src="assets/icon-01.svg" alt=""></div>
+        <div class="slide__rule"></div>
+        <p class="slide__num">01</p>
+        <h3 class="slide__title">Признание внутри комьюнити</h3>
+        <p class="slide__text">ADCR Awards — конкурс Клуба арт-директоров России, который более 20 лет объединяет ведущих экспертов индустрии. Участие погружает вас в контекст людей, с которыми вы хотите быть на одной волне.</p>
+      </article>
+      <article class="slide" aria-label="02 из 08">
+        <div class="slide__icon"><img src="assets/icon-02.svg" alt=""></div>
+        <div class="slide__rule"></div>
+        <p class="slide__num">02</p>
+        <h3 class="slide__title">Возможность войти в Клуб арт-директоров России</h3>
+        <p class="slide__text">Победа в ADCR Awards — это не только статуэтка, но и потенциальное приглашение в профессиональное сообщество ADCR. Преимущества резидентства — закрытые мероприятия и образовательные форматы, подарки от партнёров, специальные предложения и нетворкинг с теми, кто задаёт индустриальную повестку.</p>
+      </article>
+      <article class="slide" aria-label="03 из 08">
+        <div class="slide__icon"><img src="assets/icon-03.svg" alt=""></div>
+        <div class="slide__rule"></div>
+        <p class="slide__num">03</p>
+        <h3 class="slide__title">Баллы в Рейтинге креативности АКАР</h3>
+        <p class="slide__text">Победа и призовые места в ADCR Awards напрямую конвертируются в баллы Рейтинга креативности АКАР. Это измеримый вклад в позицию агентства и личный профессиональный вес.</p>
+      </article>
+      <article class="slide" aria-label="04 из 08">
+        <div class="slide__icon"><img src="assets/icon-04.svg" alt=""></div>
+        <div class="slide__rule"></div>
+        <p class="slide__num">04</p>
+        <h3 class="slide__title">Оценка от профессионального жюри — и обратная связь</h3>
+        <p class="slide__text">Жюри ADCR — это практикующие арт-директора, дизайнеры и креативные лидеры. Для многих участников даже шорт-лист становится сигналом уровня, а работа над заявкой и реакция жюри помогают увидеть проект со стороны.</p>
+      </article>
+      <article class="slide" aria-label="05 из 08">
+        <div class="slide__icon"><img src="assets/icon-05.svg" alt=""></div>
+        <div class="slide__rule"></div>
+        <p class="slide__num">05</p>
+        <h3 class="slide__title">Нетворкинг и карьерные лифты</h3>
+        <p class="slide__text">ADCR исторически работает как точка встречи креаторов и работодателей. Для молодых специалистов и студентов это шанс показать работы на высоком уровне, получить приглашение в команду или найти куратора. Для состоявшихся директоров — повод заявить о себе и своей команде.</p>
+      </article>
+      <article class="slide" aria-label="06 из 08">
+        <div class="slide__icon"><img src="assets/icon-06.svg" alt=""></div>
+        <div class="slide__rule"></div>
+        <p class="slide__num">06</p>
+        <h3 class="slide__title">Попадание в ежегодный трендбук ADCR</h3>
+        <p class="slide__text">Работы победителей и отобранные проекты призёров попадают в ежегодный трендбук, который фиксирует ключевые тенденции сезона в российской рекламе, креативе и дизайне. Это не просто публикация, а документ, на который ссылаются в индустрии.</p>
+      </article>
+      <article class="slide" aria-label="07 из 08">
+        <div class="slide__icon"><img src="assets/icon-07.svg" alt=""></div>
+        <div class="slide__rule"></div>
+        <p class="slide__num">07</p>
+        <h3 class="slide__title">Рейтинг креаторов брендинга — совместно с BrandHub</h3>
+        <p class="slide__text">ADCR Awards запустил рейтинг креаторов брендинга вместе с BrandHub — платформой, которая фиксирует профессиональные ориентиры индустрии. В отличие от рейтингов агентств, здесь отмечаются конкретные персоналии, стоящие за проектами.</p>
+      </article>
+      <article class="slide slide--dark" aria-label="08 из 08">
+        <div class="slide__icon"><img src="assets/icon-08.svg" alt=""></div>
+        <p class="slide__num">ТРЕНДБУК · ADCR AWARDS</p>
+        <h3 class="slide__title">Ключевые тенденции сезона в рекламе, креативе и дизайне</h3>
+        <a class="slide__cta" href="#footer">Смотреть трендбук →</a>
+      </article>
+    </div>
+  </div>
+  <div class="why__progress" id="whyProgress" aria-hidden="true">
+    <span class="why__seg is-on"></span><span class="why__seg"></span><span class="why__seg"></span><span class="why__seg"></span><span class="why__seg"></span><span class="why__seg"></span>
+  </div>
+</section>
+
+<!-- ============================================================ 03 — Отзывы резидентов -->
+<section class="reviews" id="reviews" aria-labelledby="reviewsTitle">
+  <div class="reviews__head">
+    <div class="container">
+      <h2 class="reviews__title" id="reviewsTitle">Отзывы резидентов</h2>
+    </div>
+  </div>
+  <div class="reviews__field" id="reviewsField" aria-label="Отзывы резидентов"></div>
+  <p class="reviews__hint" id="reviewsHint">Тяните холст влево или кликните по открытке</p>
+</section>
+
+<!-- ============================================================ 04 — Категории и требования -->
+<section class="cats" id="categories" aria-labelledby="catsTitle">
+  <div class="container">
+    <div class="cats__head">
+      <h2 class="cats__title" id="catsTitle">Категории<br>и требования</h2>
+      <a class="cats__all" href="#footer">Все категории и требования →</a>
+    </div>
+
+    <div class="cats__grid">
+
+      <article class="cat-card" tabindex="0" aria-label="Реклама, 5 категорий">
+        <div class="cat-card__inner">
+          <div class="cat-card__face cat-card__face--front">
+            <div class="cat-card__meta"><span>01</span><span>5 категорий</span></div>
+            <div class="cat-card__icon"><img src="assets/categories/icon-advertising.svg" alt="" width="48.33" height="53.3"></div>
+            <h3 class="cat-card__title">Реклама</h3>
+            <div class="cat-card__desc">Сюда подают рекламные ролики, кампании, активации, печатную и наружную рекламу</div>
+            <div class="cat-card__hint">Категории <span class="cat-card__flipicon" aria-hidden="true"><img src="assets/categories/icon-arrow.svg" alt=""></span></div>
+          </div>
+          <div class="cat-card__face cat-card__face--back">
+            <div class="cat-card__meta" aria-hidden="true"><span>01</span><span>5 категорий</span></div>
+            <div class="cat-card__title cat-card__title--back" aria-hidden="true">Реклама</div>
+            <ul class="cat-card__list">
+              <li>Фильм &amp; аудио</li>
+              <li>Опыт общения с брендом</li>
+              <li>Интегрированные кампании &amp; инновации</li>
+              <li>Интерактивные коммуникации</li>
+              <li>Печатная и наружная реклама</li>
+            </ul>
+            <a class="cat-card__more" href="#footer">Номинации и требования →</a>
+          </div>
+        </div>
+      </article>
+
+      <article class="cat-card" tabindex="0" aria-label="Дизайн, 2 категории">
+        <div class="cat-card__inner">
+          <div class="cat-card__face cat-card__face--front">
+            <div class="cat-card__meta"><span>02</span><span>2 категории</span></div>
+            <div class="cat-card__icon"><img src="assets/categories/icon-design.svg" alt="" width="50.66" height="50.68"></div>
+            <h3 class="cat-card__title">Дизайн</h3>
+            <div class="cat-card__desc">Сюда подают айдентику, упаковку, сайты и приложения</div>
+            <div class="cat-card__hint">Категории <span class="cat-card__flipicon" aria-hidden="true"><img src="assets/categories/icon-arrow.svg" alt=""></span></div>
+          </div>
+          <div class="cat-card__face cat-card__face--back">
+            <div class="cat-card__meta" aria-hidden="true"><span>02</span><span>2 категории</span></div>
+            <div class="cat-card__title cat-card__title--back" aria-hidden="true">Дизайн</div>
+            <ul class="cat-card__list">
+              <li>Диджитал дизайн</li>
+              <li>Коммуникационный дизайн</li>
+            </ul>
+            <a class="cat-card__more" href="#footer">Номинации и требования →</a>
+          </div>
+        </div>
+      </article>
+
+      <article class="cat-card" tabindex="0" aria-label="Студенты, 4 категории">
+        <div class="cat-card__inner">
+          <div class="cat-card__face cat-card__face--front">
+            <div class="cat-card__meta"><span>03</span><span>4 категории</span></div>
+            <div class="cat-card__icon"><img src="assets/categories/icon-students.svg" alt="" width="50.31" height="46.15"></div>
+            <h3 class="cat-card__title">Студенты</h3>
+            <div class="cat-card__desc">Для учащихся и выпускников рекламных школ и профильных вузов до 25 лет</div>
+            <div class="cat-card__hint">Категории <span class="cat-card__flipicon" aria-hidden="true"><img src="assets/categories/icon-arrow.svg" alt=""></span></div>
+          </div>
+          <div class="cat-card__face cat-card__face--back">
+            <div class="cat-card__meta" aria-hidden="true"><span>03</span><span>4 категории</span></div>
+            <div class="cat-card__title cat-card__title--back" aria-hidden="true">Студенты</div>
+            <ul class="cat-card__list">
+              <li>Коммуникационные идеи</li>
+              <li>Видео</li>
+              <li>Диджитал дизайн</li>
+              <li>Коммуникационный дизайн</li>
+            </ul>
+            <a class="cat-card__more" href="#footer">Номинации и требования →</a>
+          </div>
+        </div>
+      </article>
+
+      <article class="cat-card" tabindex="0" aria-label="Молодые креаторы, 4 категории">
+        <div class="cat-card__inner">
+          <div class="cat-card__face cat-card__face--front">
+            <div class="cat-card__meta"><span>04</span><span>4 категории</span></div>
+            <div class="cat-card__icon"><img src="assets/categories/icon-creators.svg" alt="" width="51.04" height="50.96"></div>
+            <h3 class="cat-card__title">Молодые креаторы</h3>
+            <div class="cat-card__desc">Дизайнеры и креаторы без профильного образования — для них возрастного ограничения нет. Также в блоке могут участвовать студенты рекламных школ старше 25 лет</div>
+            <div class="cat-card__hint">Категории <span class="cat-card__flipicon" aria-hidden="true"><img src="assets/categories/icon-arrow.svg" alt=""></span></div>
+          </div>
+          <div class="cat-card__face cat-card__face--back">
+            <div class="cat-card__meta" aria-hidden="true"><span>04</span><span>4 категории</span></div>
+            <div class="cat-card__title cat-card__title--back" aria-hidden="true">Молодые креаторы</div>
+            <ul class="cat-card__list">
+              <li>Коммуникационные идеи</li>
+              <li>Видео</li>
+              <li>Диджитал дизайн</li>
+              <li>Коммуникационный дизайн</li>
+            </ul>
+            <a class="cat-card__more" href="#footer">Номинации и требования →</a>
+          </div>
+        </div>
+      </article>
+
+    </div>
+  </div>
+</section>
+
+</main>
+
+<!-- ============================================================ Подписка и подвал -->
+<footer class="footer" id="footer">
+  <div class="footer__bg" aria-hidden="true"></div>
+  <div class="container">
+    <div class="footer__top">
+      <div class="footer__heading">
+        <h2 class="footer__title">Будьте в курсе<br>сезона</h2>
+      </div>
+      <div class="footer__desc-row">
+        <p class="footer__desc">Дедлайны, шорт-листы, календарь отраслевых событий и дайджест «Взгляд на год вперёд».</p>
+        <form class="subscribe" id="subscribeForm" novalidate>
+          <label class="sr-only" for="subscribeEmail" style="position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)">E-mail</label>
+          <input class="subscribe__field" id="subscribeEmail" type="email" name="email" placeholder="E-mail" autocomplete="email" required>
+          <button class="btn btn--white" type="submit">Подписаться</button>
+        </form>
+      </div>
+    </div>
+    <div class="footer__rule"></div>
+    <div class="footer__cols">
+      <div class="footer__brand">
+        <div class="footer__logo"><img src="assets/logo-small.svg" alt="ADCR" width="66" height="74"></div>
+        <p>Art Directors Club
+Russia Москва</p>
+      </div>
+      <nav class="footer__menu" aria-label="Меню подвала 1">
+        <a href="#about">О клубе</a><a href="#about">О конкурсе</a><a href="#categories">Категории и требования</a><a href="#about">Жюри</a>
+      </nav>
+      <nav class="footer__menu" aria-label="Меню подвала 2">
+        <a href="#why">Стоимость</a><a href="#why">Победители</a><a href="#why">Партнёры</a><a href="#why">Блог</a>
+      </nav>
+      <nav class="footer__menu" aria-label="Меню подвала 3">
+        <a href="#footer">Контакты</a><a href="#footer">Трендбук</a><a href="#footer">FAQ</a>
+      </nav>
+    </div>
+    <div class="footer__bottom" style="margin-top:32px">
+      <span>© ADCR Awards 2026</span>
+      <a href="#footer">Пользовательское соглашение</a>
+      <a href="#footer">Обработка персональных данных</a>
+      <div class="socials" aria-label="Соцсети">
+        <a href="#footer" aria-label="ВКонтакте"><img src="assets/soc-vk.svg" alt="" width="24" height="24"></a>
+        <a href="#footer" aria-label="Telegram"><img src="assets/soc-tg.svg" alt="" width="24" height="24"></a>
+        <a href="#footer" aria-label="Pinterest"><img src="assets/soc-p.svg" alt="" width="24" height="24"></a>
+      </div>
+    </div>
+  </div>
+</footer>
+
+<div class="cursor-dot" id="cursorDot" aria-hidden="true"></div>
+
+<script src="app.js" defer></script>
+</body>
+</html>
