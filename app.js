@@ -647,34 +647,34 @@ function layout() {
     zhda: { name: 'Жданович Оксана', role: 'Директор по маркетингу и<br>клиентскому опыту ИНВИТРО', bg: 'card-bg-zhdanovich.png', frame: 'stamp-frame-zhdanovich.png', photo: 'zhdanovich-186.png', quote: Q_ZHDA, pw: 148.35, ph: 83.52, px: 0.45, py: 0.09 }
   };
 
-  /* 8 открыток в композиции макета 1920×858. Геометрия — в px соответствующего компонента Figma */
+  /* 8 открыток в композиции макета 1920×979. Геометрия — в px соответствующего компонента Figma */
   var CARDS = [
-    { key: 'alex', x: 256, y: 157.8, w: 329, h: 185.38, q: [17.655, 27.162, 171.121], qs: 6.791, more: 5.093, gap: 10.865,
+    { key: 'alex', x: 262, y: 205.804, w: 329, h: 185.38, q: [17.655, 27.162, 171.121], qs: 6.791, more: 5.093, gap: 10.865,
       stamp: [233.593, 18.454, 77.899, 96.205], win: [240.676, 27.324, 63.021, 72.791], side: [194.208, 5.093, 60.775, 148.712],
       a: [18.33, 20.75, 87.937], nsz: 8.149, rsz: 4.753, rule: 2.716 },
-    { key: 'push', x: 862, y: 125, w: 357, h: 201.158, q: [19.158, 29.474, 185.684], qs: 7.368, more: 5.526, gap: 11.789,
+    { key: 'push', x: 868, y: 173, w: 357, h: 201.158, q: [19.158, 29.474, 185.684], qs: 7.368, more: 5.526, gap: 11.789,
       stamp: [253.474, 19.895, 84.528, 104.393], win: [261.159, 29.649, 68.384, 78.985], side: [210.737, 5.526, 65.947, 161.368],
       a: [19.89, 22.264, 95.421], nsz: 8.842, rsz: 5.158, rule: 2.947 },
-    { key: 'zhda', x: 1496, y: 126.708, w: 299, h: 168.477, q: [16.045, 24.685, 155.517], qs: 6.171, more: 4.628, gap: 9.874,
+    { key: 'zhda', x: 1502, y: 174.708, w: 299, h: 168.477, q: [16.045, 24.685, 155.517], qs: 6.171, more: 4.628, gap: 9.874,
       stamp: [212.293, 16.663, 70.796, 87.432], win: [218.73, 24.832, 57.274, 66.153], side: [176.5, 4.628, 55.233, 135.152],
       a: [16.663, 18.99, 79.918], nsz: 7.406, rsz: 4.32, rule: 2.469 },
-    { key: 'zhda', x: 450, y: 407, w: 365, h: 205.666, q: [19.587, 30.134, 189.845], qs: 7.53, more: 5.65, gap: 12.05,
+    { key: 'zhda', x: 456, y: 414, w: 365, h: 205.666, q: [19.587, 30.134, 189.845], qs: 7.53, more: 5.65, gap: 12.05,
       stamp: [259.154, 20.341, 86.423, 106.732], win: [267.011, 30.314, 69.917, 80.755], side: [215.459, 5.65, 67.425, 164.985],
       a: [20.341, 22.267, 97.559], nsz: 9.04, rsz: 5.27, rule: 3.01 },
-    { key: 'yur', x: -6, y: 466.189, w: 302, h: 170.167, q: [16.206, 24.933, 157.077], qs: 6.233, more: 4.675, gap: 9.973,
+    { key: 'yur', x: 0, y: 473.189, w: 302, h: 170.167, q: [16.206, 24.933, 157.077], qs: 6.233, more: 4.675, gap: 9.973,
       stamp: [214.423, 16.83, 71.506, 88.31], win: [220.924, 25.082, 57.849, 66.817], side: [178.27, 4.675, 55.787, 136.508],
       a: [16.83, 18.87, 80.72], nsz: 7.48, rsz: 4.363, rule: 2.493 },
-    { key: 'alex', x: 1114, y: 525.672, w: 282, h: 158.898, q: [15.133, 23.282, 146.675], qs: 5.82, more: 4.365, gap: 9.313,
+    { key: 'alex', x: 1120, y: 509, w: 282, h: 158.898, q: [15.133, 23.282, 146.675], qs: 5.82, more: 4.365, gap: 9.313,
       stamp: [200.223, 15.715, 66.77, 82.461], win: [206.293, 23.42, 54.018, 62.392], side: [166.464, 4.365, 52.093, 127.467],
       a: [15.72, 17.36, 75.375], nsz: 6.985, rsz: 4.074, rule: 2.328 },
-    { key: 'yur', x: 210, y: 669, w: 351, h: 197.777, q: [18.836, 28.978, 182.563], qs: 7.24, more: 5.43, gap: 11.58,
+    { key: 'yur', x: 216, y: 676, w: 351, h: 197.777, q: [18.836, 28.978, 182.563], qs: 7.24, more: 5.43, gap: 11.58,
       stamp: [249.214, 19.56, 83.108, 102.638], win: [256.77, 29.151, 67.235, 77.658], side: [207.195, 5.433, 64.839, 158.656],
       a: [19.56, 21.51, 93.817], nsz: 8.69, rsz: 5.07, rule: 2.9 },
-    { key: 'push', x: 1481, y: 579, w: 444, h: 250.18, q: [23.827, 36.656, 230.935], qs: 9.17, more: 6.87, gap: 14.66,
+    { key: 'push', x: 1487, y: 586, w: 444, h: 250.18, q: [23.827, 36.656, 230.935], qs: 9.17, more: 6.87, gap: 14.66,
       stamp: [315.245, 24.904, 105.128, 129.833], win: [324.802, 36.875, 85.049, 98.234], side: [262.093, 6.873, 82.019, 200.694],
       a: [24.745, 27.68, 118.675], nsz: 11.0, rsz: 6.41, rule: 3.67 }
   ];
-  var TOTAL = CARDS.length, REF_W = 329, REF_H = 185.38, BASE_W = 1920, BASE_H = 858;
+  var TOTAL = CARDS.length, REF_W = 329, REF_H = 185.38, BASE_W = 1920, BASE_H = 979;
 
   function esc(s) { return String(s).replace(/[&<>"]/g, function (c) { return { '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]; }); }
   function clamp(v, a, b) { return v < a ? a : v > b ? b : v; }
@@ -765,7 +765,7 @@ function layout() {
     measure();
     var mobile = fieldW < 1024;
     if (!mobile) {
-      /* десктоп: композиция Figma 1920×858, масштабируемая по ширине; размеры карточек чуть плотнее */
+      /* десктоп: композиция Figma 1920×979, масштабируемая по ширине; размеры карточек чуть плотнее */
       var ps = fieldW / BASE_W;
       var ss = clamp(fieldW / BASE_W, 0.85, 1.15);
       var ys = fieldH / BASE_H;
@@ -1109,4 +1109,120 @@ function layout() {
       card.addEventListener('mouseleave', function () { card.classList.remove('is-flipped'); });
     });
   }
+})();
+
+
+/* ============================================================ 6. Появление элементов при скролле */
+(function () {
+  'use strict';
+  var reduce = !!(window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches);
+  var items = Array.prototype.slice.call(document.querySelectorAll('[data-reveal], [data-reveal-group]'));
+  if (!items.length) return;
+  if (reduce || !('IntersectionObserver' in window)) {
+    items.forEach(function (el) { el.classList.add('is-in'); });
+    return;
+  }
+  /* заголовок: каждое слово — отдельный элемент, чтобы текст «поднимался» по словам */
+  function splitTitle(el) {
+    var k = 0;
+    (function walk(node) {
+      Array.prototype.slice.call(node.childNodes).forEach(function (n) {
+        if (n.nodeType === 3) {
+          var frag = document.createDocumentFragment();
+          n.nodeValue.split(/(\s+)/).forEach(function (part) {
+            if (!part) return;
+            if (/^\s+$/.test(part)) { frag.appendChild(document.createTextNode(' ')); return; }
+            var w = document.createElement('span'); w.className = 't-w';
+            var i = document.createElement('span'); i.className = 't-i'; i.textContent = part;
+            i.style.setProperty('--k', k++);
+            w.appendChild(i); frag.appendChild(w);
+          });
+          node.replaceChild(frag, n);
+        } else if (n.nodeType === 1 && n.tagName !== 'BR') {
+          walk(n);
+        }
+      });
+    })(el);
+  }
+  items.forEach(function (el) {
+    if (el.getAttribute('data-reveal') === 'title') splitTitle(el);
+    if (!el.hasAttribute('data-reveal-group')) return;
+    Array.prototype.forEach.call(el.children, function (k, i) { k.style.setProperty('--reveal-delay', (i * 90) + 'ms'); });
+  });
+  var io = new IntersectionObserver(function (entries) {
+    entries.forEach(function (e) {
+      if (!e.isIntersecting) return;
+      e.target.classList.add('is-in');
+      io.unobserve(e.target);
+    });
+  }, { rootMargin: '0px 0px -10% 0px', threshold: 0.12 });
+  items.forEach(function (el) { io.observe(el); });
+})();
+
+/* ============================================================ 7. Подвал наплывает на последний блок */
+(function () {
+  'use strict';
+  var footer = document.getElementById('footer');
+  var last = document.getElementById('partners');
+  if (!footer || !last) return;
+  var reduce = !!(window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches);
+  var root = document.documentElement;
+  var target = 0, cur = 0, raf = 0;
+
+  function measure() {
+    var cs = getComputedStyle(root);
+    var ov = parseFloat(cs.getPropertyValue('--overlap')) || 0;
+    var fh = footer.offsetHeight || 600;
+    target = Math.min(ov, fh * 0.5);
+  }
+  /* 1 — подвал вот-вот въедет в экран, 0 — подвал дошёл до конца документа */
+  function progress() {
+    var vh = window.innerHeight || 900;
+    var fh = footer.offsetHeight || 600;
+    var top = footer.offsetTop - (window.scrollY || window.pageYOffset || 0);
+    var p = (vh - top) / fh;
+    return p < 0 ? 0 : p > 1 ? 1 : p;
+  }
+  function value() {
+    var p = progress();
+    return target * (1 - (p * p * (3 - 2 * p)));
+  }
+  function tick() {
+    raf = 0;
+    var v = value();
+    cur += (v - cur) * (reduce ? 1 : 0.16);
+    if (Math.abs(v - cur) < 0.15) cur = v;
+    footer.style.setProperty('--fs', cur.toFixed(2) + 'px');
+    if (Math.abs(v - cur) > 0.05) raf = requestAnimationFrame(tick);
+  }
+  function wake() { if (!raf) raf = requestAnimationFrame(tick); }
+
+  measure();
+  cur = value();
+  footer.style.setProperty('--fs', cur.toFixed(2) + 'px');
+  window.addEventListener('scroll', wake, { passive: true });
+  window.addEventListener('resize', function () { measure(); wake(); });
+  window.addEventListener('load', function () { measure(); wake(); });
+
+  /* колёсико над подвалом продолжает двигать страницу (обычная позиция подвала), а результат плавно гаснет */
+  var anchor = null, prog = false;
+  window.addEventListener('wheel', function (e) {
+    var r = footer.getBoundingClientRect();
+    var vh = window.innerHeight || 900;
+    /* подвал уже в кадре и лежит поверх партнёров */
+    if (r.top > vh || r.top < 0) return;
+    if (!(e.target && e.target.closest && e.target.closest('.footer'))) return;
+    var maxY = document.documentElement.scrollHeight - vh;
+    if (anchor === null || Math.abs(anchor - (window.scrollY || 0)) > 2) anchor = window.scrollY || 0;
+    anchor = anchor + e.deltaY;
+    if (anchor < 0) anchor = 0;
+    if (anchor > maxY) anchor = maxY;
+    e.preventDefault();
+    prog = true;
+    if (Math.abs(anchor - (window.scrollY || 0)) > 0.5) window.scrollTo({ top: anchor, left: 0, behavior: 'instant' });
+  }, { passive: false });
+  window.addEventListener('scroll', function () {
+    if (prog) { prog = false; return; }
+    anchor = null;
+  }, { passive: true });
 })();
